@@ -66,11 +66,4 @@ This project uses Tailwind CSS for styling with the following features:
 - `npm run format` - Format code with Prettier
 
 
-
-
-
-- Built with [Rocket.new](https://rocket.new)
-- Powered by Next.js and React
-- Styled with Tailwind CSS
-
 Built with ❤️ on Rocket.new
