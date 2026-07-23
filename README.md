@@ -65,13 +65,7 @@ This project uses Tailwind CSS for styling with the following features:
 - `npm run lint:fix` - Fix ESLint issues automatically
 - `npm run format` - Format code with Prettier
 
-## 📱 Deployment
 
-Build the application for production:
-
-  ```bash
-  npm run build
-  ```
 
 
 
